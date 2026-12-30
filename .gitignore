@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Production builds & Electron executables
+dist/
+release/
+
+# Local raw / staging folders
+Images for examples/
+Nesting maker pro/
+github-repo/
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es-ES" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Laser Kit — All-in-one offline CAD/CAM web & desktop suite for laser cutting, engraving, CNC 16-bit heightmaps, 3D parametric boxes, Potrace vectorizing, stencils, and True-Shape FFT nesting."
+    />
+    <meta property="og:title" content="Laser Kit | Suite de Taller Láser y CNC" />
+    <meta
+      property="og:description"
+      content="Suite CAM 100% en navegador y escritorio: Box Studio 3D, Puzzle 2D/3D, Stencil Maker, Potrace SVG, Parametric Wall Art, Layered Slicer, CNC Heightmap 16-bit y Nesting Maker Pro FFT."
+    />
+    <meta property="og:image" content="./icon.png" />
+    <meta property="og:type" content="website" />
+    <title>Laser Kit | Suite de Taller Láser y CNC</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('laserkit-theme');
+          if (t === 'light' || t === 'dark') {
+            document.documentElement.dataset.theme = t;
+            document.documentElement.style.colorScheme = t;
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased overflow-hidden select-none">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

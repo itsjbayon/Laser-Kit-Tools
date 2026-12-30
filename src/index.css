@@ -1,0 +1,297 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   LASER KIT v1.2 — INDUSTRIAL CARBON & LASER AMBER (DARK + LIGHT STUDIO)
+   ============================================================================ */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Semantic Design Tokens — Industrial Carbon & Laser Amber */
+  --lk-bg: #111214;
+  --lk-viewport: #101113;
+  --lk-surface: #18191c;
+  --lk-surface-alt: #141518;
+  --lk-elevated: #1e2025;
+  --lk-border: #2a2c32;
+  --lk-border-strong: #363942;
+  --lk-text: #f4f4f5;
+  --lk-text-secondary: #c4c7d0;
+  --lk-text-muted: #868a96;
+  --lk-accent: #ff6a1a;
+  --lk-accent-hover: #ff7e38;
+  --lk-accent-soft: rgba(255, 106, 26, 0.14);
+  --lk-accent-border: rgba(255, 106, 26, 0.45);
+  --lk-accent-fg: #ffffff;
+  --lk-hud-bg: rgba(20, 21, 24, 0.9);
+
+  /* Remap Tailwind v4 Slate -> Matte Industrial Carbon/Graphite (no blue tint) */
+  --color-slate-950: #101113;
+  --color-slate-900: #16171b;
+  --color-slate-800: #25272d;
+  --color-slate-700: #343740;
+  --color-slate-600: #525663;
+  --color-slate-500: #777c8a;
+  --color-slate-400: #9da2ae;
+  --color-slate-300: #c8ccd4;
+  --color-slate-200: #e2e5ea;
+  --color-slate-100: #f3f4f6;
+  --color-slate-50: #fafafa;
+
+  /* Remap Emerald / Sky / Cyan -> Unified Laser Amber (#FF6A1A) */
+  --color-emerald-950: #2c1205;
+  --color-emerald-900: #4a1d08;
+  --color-emerald-800: #7a2e0d;
+  --color-emerald-700: #c2410c;
+  --color-emerald-600: #ea580c;
+  --color-emerald-500: #ff6a1a;
+  --color-emerald-400: #ff7e38;
+  --color-emerald-300: #ffa066;
+  --color-emerald-200: #ffc6a3;
+
+  --color-sky-950: #2c1205;
+  --color-sky-900: #4a1d08;
+  --color-sky-800: #7a2e0d;
+  --color-sky-700: #c2410c;
+  --color-sky-600: #ea580c;
+  --color-sky-500: #ff6a1a;
+  --color-sky-400: #ff7e38;
+  --color-sky-300: #ffa066;
+  --color-sky-200: #ffc6a3;
+
+  --color-cyan-950: #2c1205;
+  --color-cyan-900: #4a1d08;
+  --color-cyan-800: #7a2e0d;
+  --color-cyan-700: #c2410c;
+  --color-cyan-600: #ea580c;
+  --color-cyan-500: #ff6a1a;
+  --color-cyan-400: #ff7e38;
+  --color-cyan-300: #ffa066;
+  --color-cyan-200: #ffc6a3;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Semantic Design Tokens — Daylight Industrial Studio & Laser Amber */
+  --lk-bg: #f3f5f8;
+  --lk-viewport: #f1f4f8;
+  --lk-surface: #ffffff;
+  --lk-surface-alt: #f8f9fb;
+  --lk-elevated: #eef1f5;
+  --lk-border: #e1e5ed;
+  --lk-border-strong: #cbd2de;
+  --lk-text: #111214;
+  --lk-text-secondary: #374151;
+  --lk-text-muted: #647082;
+  --lk-accent: #f05a10;
+  --lk-accent-hover: #dc4c08;
+  --lk-accent-soft: rgba(240, 90, 16, 0.11);
+  --lk-accent-border: rgba(240, 90, 16, 0.42);
+  --lk-accent-fg: #ffffff;
+  --lk-hud-bg: rgba(255, 255, 255, 0.92);
+
+  /* Remap Tailwind v4 Slate -> Crisp Daylight Studio Surfaces & Charcoal Ink */
+  --color-slate-950: #f1f3f7;
+  --color-slate-900: #ffffff;
+  --color-slate-800: #e2e6ee;
+  --color-slate-700: #cbd2de;
+  --color-slate-600: #94a0b2;
+  --color-slate-500: #647082;
+  --color-slate-400: #4b5565;
+  --color-slate-300: #333c4a;
+  --color-slate-200: #1f2633;
+  --color-slate-100: #111214;
+  --color-slate-50: #090a0c;
+
+  /* Remap Emerald / Sky / Cyan -> High-Contrast Laser Amber for Light Mode */
+  --color-emerald-950: #fff2ea;
+  --color-emerald-900: #ffe6d5;
+  --color-emerald-800: #fdba8c;
+  --color-emerald-700: #c2410c;
+  --color-emerald-600: #dc4c08;
+  --color-emerald-500: #f05a10;
+  --color-emerald-400: #ea580c;
+  --color-emerald-300: #c2410c;
+  --color-emerald-200: #9a3412;
+
+  --color-sky-950: #fff2ea;
+  --color-sky-900: #ffe6d5;
+  --color-sky-800: #fdba8c;
+  --color-sky-700: #c2410c;
+  --color-sky-600: #dc4c08;
+  --color-sky-500: #f05a10;
+  --color-sky-400: #ea580c;
+  --color-sky-300: #c2410c;
+  --color-sky-200: #9a3412;
+
+  --color-cyan-950: #fff2ea;
+  --color-cyan-900: #ffe6d5;
+  --color-cyan-800: #fdba8c;
+  --color-cyan-700: #c2410c;
+  --color-cyan-600: #dc4c08;
+  --color-cyan-500: #f05a10;
+  --color-cyan-400: #ea580c;
+  --color-cyan-300: #c2410c;
+  --color-cyan-200: #9a3412;
+
+  /* Keep purple/amber/red/rose readable on white cards */
+  --color-purple-950: #f5f0ff;
+  --color-purple-900: #ede5ff;
+  --color-purple-200: #6b21a8;
+  --color-purple-300: #7e22ce;
+  --color-red-950: #fef2f2;
+  --color-amber-950: #fffbeb;
+  --color-amber-300: #b45309;
+  --color-amber-200: #92400e;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body, #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Inter", "Segoe UI", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--lk-bg);
+    color: var(--lk-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Precision CAD scrollbars */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--lk-border-strong);
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--lk-accent);
+  }
+
+  /* Sleek precision range inputs */
+  input[type="range"] {
+    height: 4px;
+    border-radius: 999px;
+    cursor: pointer;
+    accent-color: var(--lk-accent);
+  }
+}
+
+/* ============================================================================
+   HARMONIZE ARBITRARY HEX SURFACES ACROSS ALL 11 TOOLS (DARK & LIGHT)
+   ============================================================================ */
+.bg-\[\#06090f\],
+.bg-\[\#070b12\],
+.bg-\[\#080d14\],
+.bg-\[\#080d16\],
+.bg-\[\#090d14\],
+.bg-\[\#090e14\],
+.bg-\[\#101216\] {
+  background-color: var(--lk-viewport) !important;
+}
+
+.bg-\[\#0a1017\],
+.bg-\[\#0a1018\],
+.bg-\[\#0a1019\],
+.bg-\[\#0b111b\],
+.bg-\[\#0b111c\],
+.bg-\[\#0d141c\] {
+  background-color: var(--lk-surface) !important;
+}
+
+.bg-\[\#0f1722\] {
+  background-color: var(--lk-elevated) !important;
+}
+
+/* Light-mode typography contrast safeguards for inherited tool classes */
+[data-theme="light"] .text-white {
+  color: #111214;
+}
+
+[data-theme="light"] .hover\:text-white:hover {
+  color: #111214;
+}
+
+/* Preserve crisp white ink on solid colored buttons & badges in light mode */
+[data-theme="light"] .lk-on-accent,
+[data-theme="light"] .bg-emerald-500.text-white,
+[data-theme="light"] .bg-emerald-600.text-white,
+[data-theme="light"] .bg-sky-500.text-white,
+[data-theme="light"] .bg-sky-600.text-white,
+[data-theme="light"] .bg-cyan-500.text-white,
+[data-theme="light"] .bg-cyan-600.text-white,
+[data-theme="light"] .bg-blue-500.text-white,
+[data-theme="light"] .bg-blue-600.text-white,
+[data-theme="light"] .bg-red-500.text-white,
+[data-theme="light"] .bg-red-600.text-white,
+[data-theme="light"] .bg-rose-500.text-white,
+[data-theme="light"] .bg-rose-600.text-white,
+[data-theme="light"] .bg-orange-500.text-white,
+[data-theme="light"] .bg-orange-600.text-white,
+[data-theme="light"] .bg-purple-600.text-white,
+[data-theme="light"] .bg-indigo-600.text-white,
+[data-theme="light"] .bg-gradient-to-r.text-white,
+[data-theme="light"] .bg-gradient-to-br.text-white {
+  color: #ffffff !important;
+}
+
+[data-theme="light"] .shadow-2xl,
+[data-theme="light"] .shadow-xl {
+  --tw-shadow-color: rgba(15, 23, 42, 0.12);
+}
+
+/* Semantic Primary CTA Button (Industrial Laser Amber) */
+.lk-btn-primary {
+  background-color: var(--lk-accent);
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(255, 106, 26, 0.25);
+}
+.lk-btn-primary:hover {
+  background-color: var(--lk-accent-hover);
+}
+
+/* ============================================================================
+   BLUEPRINT / GRID PATTERNS FOR THE 2D LASER BED (DARK & LIGHT)
+   ============================================================================ */
+.laser-grid-dark {
+  background-color: #101113;
+  background-image:
+    radial-gradient(circle, rgba(255, 106, 26, 0.14) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 20px 20px, 100px 100px, 100px 100px;
+}
+
+.laser-grid-honeycomb {
+  background-color: #141518;
+  background-image: radial-gradient(rgba(255, 126, 56, 0.12) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+[data-theme="light"] .laser-grid-dark {
+  background-color: #f1f4f8;
+  background-image:
+    radial-gradient(circle, rgba(15, 23, 42, 0.14) 1px, transparent 1px),
+    linear-gradient(to right, rgba(15, 23, 42, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px, 100px 100px, 100px 100px;
+}
+
+[data-theme="light"] .laser-grid-honeycomb {
+  background-color: #eceff4;
+  background-image: radial-gradient(rgba(240, 90, 16, 0.16) 1.4px, transparent 1.4px);
+  background-size: 16px 16px;
+}
