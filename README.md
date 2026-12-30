@@ -70,15 +70,6 @@ npm run electron:build:portable
 
 ---
 
-## 🌐 Free Web Deployment (0 €/month)
-
-Laser Kit runs **100% client-side in the browser** (no backend server required):
-
-- **GitHub Pages (Automatic):** Push this repository to GitHub (`main` branch), then go to **Settings → Pages → Source: GitHub Actions**. The included `.github/workflows/deploy-pages.yml` workflow builds and publishes the live web app automatically on every push.
-- **Vercel / Cloudflare Pages / Netlify:** Import the repository directly with build command `npm run build` and output directory `dist`.
-
----
-
 ## 📄 License & Credits
 
 MIT License — Copyright (c) 2026 Javier Bayón.
